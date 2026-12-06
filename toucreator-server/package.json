@@ -20,8 +20,8 @@
   },
   "devDependencies": {
     "@graphql-codegen/cli": "^2.16.2",
-    "@graphql-codegen/typescript": "^2.8.2",
-    "@graphql-codegen/typescript-resolvers": "^2.7.7",
+    "@graphql-codegen/typescript": "^7.0.1",
+    "@graphql-codegen/typescript-resolvers": "^7.0.1",
     "nodemon": "^2.0.20",
     "ts-node": "^10.9.1"
   }
