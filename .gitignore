@@ -1,3 +1,5 @@
-toucreator-client/node_modules
-toucreator-server/node_modules
-toucreator-server/build
+node_modules
+.next
+next-env.d.ts
+*.tsbuildinfo
+.env*
